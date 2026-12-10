@@ -135,41 +135,23 @@ main_term:
     replacement: "Transsexual people's writings, American"
     rationale: "Using 'Transsexual people' would follow the pattern of similar LCSH changes like 'Bisexual people' and 'Gay people' and 'Transgender people.'"
   "McKinley, Mount (Alaska)":
-    replacement: ["Denali, Mount (Alaska)", "McKinley, Mount (Alaska)"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Denali, Mount (Alaska)":
-    replacement: ["Denali, Mount (Alaska)", "McKinley, Mount (Alaska)"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Denali, Mount (Alaska)"
+    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain.'  
   "America, Gulf of":
-    replacement: ["Mexico, Gulf of", "America, Gulf of"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Mexico, Gulf of":
-    replacement: ["Mexico, Gulf of", "America, Gulf of"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Mexico, Gulf of"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "America, Gulf of, Region":
-    replacement: ["Mexico, Gulf of, Region", "America, Gulf of, Region"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Mexico, Gulf of, Region":
-    replacement: ["Mexico, Gulf of, Region", "America, Gulf of, Region"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Mexico, Gulf of, Region"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "Mount McKinley National Park Headquarters Historic District (Alaska)":
-    replacement: ["Mount McKinley National Park Headquarters Historic District (Alaska)", "Denali National Park and Preserve Headquarters (Alaska)"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Denali National Park and Preserve Headquarters (Alaska)":
-    replacement: ["Mount McKinley National Park Headquarters Historic District (Alaska)", "Denali National Park and Preserve Headquarters (Alaska)"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Denali National Park and Preserve Headquarters (Alaska)"
+    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain.'
   "Central Slope (Gulf of America)":
-    replacement: ["Central Slope (Gulf of Mexico)", "Central Slope (Gulf of America)"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Central Slope (Gulf of Mexico)":
-    replacement: ["Central Slope (Gulf of Mexico)", "Central Slope (Gulf of America)"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Mexico, Gulf of, Watershed":
-    replacement: ["Mexico, Gulf of, Watershed", "America, Gulf of, Watershed"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Central Slope (Gulf of Mexico)"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "America, Gulf of, Watershed":
-    replacement: ["Mexico, Gulf of, Watershed", "America, Gulf of, Watershed"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Mexico, Gulf of, Watershed"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "America, Lake (N.Y. and Ont.)":
     replacement: "Ontario, Lake (N.Y. and Ont.)"
     rationale: 'Use common terminology'
@@ -181,41 +163,23 @@ main_term:
     rationale: 'Use common terminology'
 subdivision:
   "America, Gulf of":
-    replacement: ["Mexico, Gulf of", "America, Gulf of"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Mexico, Gulf of":
-    replacement: ["Mexico, Gulf of", "America, Gulf of"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Mexico, Gulf of"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "America, Gulf of, Region":
-    replacement: ["Mexico, Gulf of, Region", "America, Gulf of, Region"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Mexico, Gulf of, Region":
-    replacement: ["Mexico, Gulf of, Region", "America, Gulf of, Region"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Mexico, Gulf of, Watershed":
-    replacement: ["Mexico, Gulf of, Watershed", "America, Gulf of, Watershed"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Mexico, Gulf of, Region"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "America, Gulf of, Watershed":
-    replacement: ["Mexico, Gulf of, Watershed", "America, Gulf of, Watershed"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Mexico, Gulf of, Watershed"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "Central Slope (Gulf of America)":
-    replacement: ["Central Slope (Gulf of America)", "Central Slope (Gulf of Mexico)"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Central Slope (Gulf of Mexico)":
-    replacement: ["Central Slope (Gulf of America)", "Central Slope (Gulf of Mexico)"]
-    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Central Slope (Gulf of Mexico)"
+    rationale: 'The term "Mexico, Gulf of" reflects literary warrant as well as colloquial usage patterns, and the term "America, Gulf of" is politically contested.'
   "Evacuation and relocation, 1942-1945":
     replacement: "Forced removal and internment, 1942-1945"
     rationale: "This subdivision has been updated by the Library of Congress, but some partner records have not yet been updated to reflect this."
   "McKinley, Mount":
-    replacement: ["Denali, Mount", "McKinley, Mount"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Denali, Mount":
-    replacement: ["Denali, Mount", "McKinley, Mount"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Denali, Mount"
+    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain.'
   "Mount McKinley National Park Headquarters Historic District":
-    replacement: ["Mount McKinley National Park Headquarters Historic District", "Denali National Park and Preserve Headquarters"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
-  "Denali National Park and Preserve Headquarters":
-    replacement: ["Mount McKinley National Park Headquarters Historic District", "Denali National Park and Preserve Headquarters"]
-    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain. PUL decided to display both the old and new versions of this LCSH heading.'
+    replacement: "Denali National Park and Preserve Headquarters"
+    rationale: 'Denali is one of many long-standing Native names for this mountain, the name in common usage in Alaska, and the name with the most literary warrant. The Alaska Legislature has consistently requested that this mountain be called "Denali" since 1975, which was reaffirmed again in 2025. On the other hand, the name Mount McKinley had only been in use since 1896, in honor of a man who never set foot in Alaska or had any connection to the mountain.'

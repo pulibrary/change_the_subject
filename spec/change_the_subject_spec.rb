@@ -119,7 +119,7 @@ RSpec.describe ChangeTheSubject do
 
     context "when the subdivision term is not at the beginning of the string" do
       let(:subject_terms) { ["Banks (Oceanography)—America, Gulf of."] }
-      let(:fixed_subject_terms) { ["Banks (Oceanography)—Mexico, Gulf of", "Banks (Oceanography)—America, Gulf of"] }
+      let(:fixed_subject_terms) { ["Banks (Oceanography)—Mexico, Gulf of"] }
 
       it "changes the subdivision term" do
         expect(described_class.fix(subject_terms: subject_terms)).to eq fixed_subject_terms
@@ -127,8 +127,8 @@ RSpec.describe ChangeTheSubject do
     end
 
     context "when there is a period at the end of the term" do
-      let(:subject_terms) { ["America, Gulf of.", "Mexico, Gulf of."] }
-      let(:fixed_subject_terms) { ["Mexico, Gulf of", "America, Gulf of"] }
+      let(:subject_terms) { ["America, Gulf of."] }
+      let(:fixed_subject_terms) { ["Mexico, Gulf of"] }
 
       it "removes the period and updates the term" do
         expect(described_class.fix(subject_terms: subject_terms)).to eq fixed_subject_terms
@@ -142,7 +142,7 @@ RSpec.describe ChangeTheSubject do
     # for each each element in the replacement array
     it "returns the expected subdivision" do
       # we may need to use a different method to calculate new headings
-      expect(described_class.new.check_for_replacement_subdivision(term: "Banks (Oceanography)—America, Gulf of")).to eq(["Banks (Oceanography)—Mexico, Gulf of", "Banks (Oceanography)—America, Gulf of"])
+      expect(described_class.new.check_for_replacement_subdivision(term: "Banks (Oceanography)—America, Gulf of")).to eq("Banks (Oceanography)—Mexico, Gulf of")
     end
 
     context "with a single main term" do
@@ -300,9 +300,7 @@ RSpec.describe ChangeTheSubject do
       let(:fixed_subject_terms) do
         [
           "Banks (Oceanography) || Mexico, Gulf of",
-          "Banks (Oceanography) || America, Gulf of",
-          "Bottlenose dolphin — Mexico, Gulf of — Behavior",
-          "Bottlenose dolphin — America, Gulf of — Behavior"
+          "Bottlenose dolphin — Mexico, Gulf of — Behavior"
         ]
       end
 
